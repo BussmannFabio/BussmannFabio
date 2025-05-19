@@ -2,7 +2,7 @@
 <h3 align="center">Aspiring Software Developer & Analyst</h3>
 
 <p align="center">
-A full-stack developer who loves turning coffee into clean code. I build modern web apps using Angular for dynamic interfaces and Django REST Framework for bulletproof backends, with TypeScript/JavaScript as my trusty sidekicks across the stack.
+Full-stack developer especializado na criação de aplicações web modernas. Utilizo Angular para interfaces dinâmicas e o Django REST Framework para backends robustos, com TypeScript e JavaScript como principais ferramentas no desenvolvimento front-end e integração full stack.
 </p>
 
 <h2 align="center">🛠️ Dev Tools</h2>

@@ -1,9 +1,8 @@
-<h1 align="center">Hey! I'm Fabio Bussmann</h1>
-<h3 align="center">Aspiring Software Developer & Analyst</h3>
+# Fabio Bussmann
 
-<p align="center">
-Full-stack developer especializado na criação de aplicações web modernas. Utilizo Angular para interfaces dinâmicas e o Django REST Framework para backends robustos, com TypeScript e JavaScript como principais ferramentas no desenvolvimento front-end e integração full stack.
-</p>
+**Desenvolvimento web full stack · Análise de sistemas**
+
+Desenvolvo interfaces com Angular e TypeScript e integro aplicações a APIs REST. No back-end, trabalho com Django REST Framework e Node.js.
 
 <h2 align="center">🛠️ Dev Tools</h2>
 

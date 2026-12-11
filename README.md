@@ -38,7 +38,9 @@ I build web interfaces with Angular and TypeScript and connect them to REST APIs
   </a>
 </p>
 
-<p align="center"> <img height="180em" src="https://github-stats-extended.vercel.app/api?username=BussmannFabio&show_icons=true&theme=radical" alt="Fabio’s GitHub stats" /> <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=BussmannFabio&layout=compact&theme=radical" alt="Top languages in public repositories" /> </p>
+<p align="center"> <img height="180em" src="https://github-stats-extended.vercel.app/api?username=BussmannFabio&show_icons=true&theme=radical&show=contributions&hide=contribs" alt="Fabio’s GitHub stats" /> <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=BussmannFabio&layout=compact&theme=radical" alt="Top languages in public repositories" /> </p>
+
+<p align="center"><a href="https://github.com/BussmannFabio?org=ValeMind-Tech&amp;year_list=1">View my ValeMind Tech contributions</a></p>
 
 <p align="center">
   <em>"Curiosity is the key to knowledge, it leads ourselves to question everything around us." — René Descartes</em>

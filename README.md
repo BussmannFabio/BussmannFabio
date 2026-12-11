@@ -1,8 +1,8 @@
 # Fabio Bussmann
 
-**Desenvolvimento web full stack · Análise de sistemas**
+**Full-Stack Web Development · Systems Analysis**
 
-Desenvolvo interfaces com Angular e TypeScript e integro aplicações a APIs REST. No back-end, trabalho com Django REST Framework e Node.js.
+I build web interfaces with Angular and TypeScript and connect them to REST APIs. On the backend, I work with Django REST Framework and Node.js.
 
 <h2 align="center">🛠️ Dev Tools</h2>
 
@@ -38,7 +38,7 @@ Desenvolvo interfaces com Angular e TypeScript e integro aplicações a APIs RES
   </a>
 </p>
 
-<p align="center"> <img height="180em" src="https://github-readme-stats.vercel.app/api?username=BussmannFabio&show_icons=true&theme=radical&count_private=true" alt="Fabio's stats" /> <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BussmannFabio&layout=compact&theme=radical" alt="Top langs" /> </p>
+<p align="center"> <img height="180em" src="https://github-stats-extended.vercel.app/api?username=BussmannFabio&show_icons=true&theme=radical" alt="Fabio’s GitHub stats" /> <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=BussmannFabio&layout=compact&theme=radical" alt="Top languages in public repositories" /> </p>
 
 <p align="center">
   <em>"Curiosity is the key to knowledge, it leads ourselves to question everything around us." — René Descartes</em>
